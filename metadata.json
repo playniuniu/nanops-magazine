@@ -1,0 +1,8 @@
+
+{
+  "name": "Time Person of the Year Image Beautifier",
+  "description": "An application to transform your photos into the iconic 'Time Person of the Year' style using AI. Capture an image with your webcam or upload a file, then use text prompts to edit and perfect your cover-worthy portrait.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
